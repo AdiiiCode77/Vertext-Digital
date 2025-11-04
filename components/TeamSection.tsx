@@ -107,8 +107,8 @@ export const TeamSection = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-10 md:mb-12"
         >
-          <h2 className="text-3xl md:text-5xl font-bold mb-4 text-foreground">
-            Meet Our <CurvyHighlight>Team</CurvyHighlight>
+          <h2 className="text-xl md:text-5xl font-bold mb-4 text-foreground">
+             <CurvyHighlight>Meet Our</CurvyHighlight>Team
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
             Talented professionals dedicated to your success

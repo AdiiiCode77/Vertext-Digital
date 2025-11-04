@@ -36,7 +36,7 @@ export const ContactSection = () => {
   ];
 
   return (
-    <section id="contact" className="py-20 md:py-32 bg-background scroll-mt-24 md:scroll-mt-28" ref={ref}>
+    <section id="contact" className="py-20 md:py-32 bg-background scroll-mt-12 md:scroll-mt-24" ref={ref}>
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
@@ -44,8 +44,8 @@ export const ContactSection = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <h2 className="relative text-3xl md:text-5xl font-bold mb-4 text-foreground">
-          Get In <CurvyHighlight>Touch</CurvyHighlight>
+          <h2 className="relative text-xl md:text-5xl font-bold mb-4 text-foreground">
+           <CurvyHighlight>Get In</CurvyHighlight> Touch
           </h2>
 
           <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
